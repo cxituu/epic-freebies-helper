@@ -2,10 +2,11 @@ name: Epic Awesome Gamer (Scheduled)
 
 on:
   workflow_dispatch: # 手动触发
-  schedule:
-    # 每周四 UTC 15:20 运行一次（北京时间周四 23:20）
-    # 该时间点放在 Epic 周免刷新之后，避免过早触发。
-    - cron: '20 4,16 * * *'
+  # 【已停用】定时调度已移除：领取已迁移到 N100 软路由的 Docker 容器，
+  # 云端不再自动登录，避免同一账号多地并发触发 Epic 风控。
+  # 如需恢复云端调度，取消下面两行注释并重新 Enable workflow。
+  # schedule:
+  #   - cron: '20 4,16 * * *'
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
